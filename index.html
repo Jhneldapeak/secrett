@@ -93,11 +93,26 @@
       gap: 22px;
     }
 
+    .header-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
     h1 {
       font-family: 'Fredoka One', cursive;
       font-size: 2.4rem;
       letter-spacing: 1.5px;
       text-shadow: 0 4px 16px rgba(255, 179, 198, 0.45);
+    }
+
+    .hint-text {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffe5ec;
+      opacity: 0.9;
+      letter-spacing: 0.4px;
     }
 
     /* Tightly Grouped Photo Cards (3 Cards) */
@@ -337,7 +352,10 @@
 
   <!-- Compact, Snug Main Container -->
   <div class="cozy-wrapper">
-    <h1>MERRY CHRISTMAS</h1>
+    <div class="header-group">
+      <h1>MERRY CHRISTMAS</h1>
+      <p class="hint-text">press the pictures :3</p>
+    </div>
 
     <div class="stage">
       <div class="cards-wrapper">
